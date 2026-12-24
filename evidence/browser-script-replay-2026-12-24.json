@@ -1,0 +1,62 @@
+{
+  "sourceCommit": "3e43df57a944edd199975937f0b621bc0f14e5fb",
+  "sourceBlob": "1057406974a5333a18429fc42f40639217d35213",
+  "environment": "V8 JavaScript with minimal simulated document; scripts 0,1,2,3,7,8,9 executed (zero-based); no real browser or cryptographic tests",
+  "timestamp": "2026-12-24T22:25:53.984Z",
+  "replay": {
+    "scope": "Partial browser replay",
+    "results": [
+      {
+        "panel": "CV-001-run",
+        "output": "{\n  \"a\": \"5/10\",\n  \"normSquared\": \"100/100\",\n  \"unitary\": true,\n  \"arithmetic\": \"Exact integer check\"\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "run",
+        "output": "{\n  \"scope\": \"Exact unit-parameter coefficient calculation\",\n  \"range\": 1,\n  \"coefficients\": [\n    \"1/3\",\n    \"1/15\"\n  ],\n  \"sharpConstant\": \"1/1920\",\n  \"errorExponent\": 6,\n  \"arithmetic\": \"BigInt rational\",\n  \"timestamp\": \"2026-12-24T22:25:53.982Z\"\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "CV-003-run",
+        "output": "{\n  \"range\": 1,\n  \"boundary\": \"-1/15\",\n  \"globallyNonnegative\": false,\n  \"scope\": \"Exact reference evaluation, not independent recurrence\"\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "CV-005-run",
+        "output": "{\n  \"degree\": 4,\n  \"coefficientsAscending\": [\n    \"1\",\n    \"-32\",\n    \"160\",\n    \"-256\",\n    \"128\"\n  ],\n  \"monicDenominator\": \"128\",\n  \"uniformNorm\": \"1/128\",\n  \"expectedLeading\": \"128\",\n  \"pass\": true\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "cv007run",
+        "output": "{\n  \"lowerBound\": \"185/300\",\n  \"upperBound\": \"415/300\",\n  \"probabilityUpperBound\": \"41500/3000000\",\n  \"certificate\": true,\n  \"scope\": \"Sufficient bound; failure is inconclusive\"\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "cv009run",
+        "output": "{\n  \"degree\": 4,\n  \"L\": 0.01,\n  \"t\": 0.25,\n  \"normalisedCorrection\": -0.0002465989156453516,\n  \"limit\": -0.000244140625,\n  \"absoluteDifference\": 0.000002458290645351586\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "cv010run",
+        "output": "{\n  \"degree\": 4,\n  \"nodes\": [\n    {\n      \"j\": 0,\n      \"t\": 0,\n      \"expectedSign\": 1,\n      \"evaluated\": 1\n    },\n    {\n      \"j\": 1,\n      \"t\": 0.1464466094067262,\n      \"expectedSign\": -1,\n      \"evaluated\": -0.9999999999999999\n    },\n    {\n      \"j\": 2,\n      \"t\": 0.49999999999999994,\n      \"expectedSign\": 1,\n      \"evaluated\": 1\n    },\n    {\n      \"j\": 3,\n      \"t\": 0.8535533905932737,\n      \"expectedSign\": -1,\n      \"evaluated\": -1\n    },\n    {\n      \"j\": 4,\n      \"t\": 1,\n      \"expectedSign\": 1,\n      \"evaluated\": 1\n    }\n  ]\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "c11run",
+        "output": "{\n  \"lower\": 1000,\n  \"upper\": 1400,\n  \"denominator\": 10000000\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "test",
+        "output": "{\n  \"passed\": 4,\n  \"total\": 4,\n  \"results\": [\n    {\n      \"range\": 1,\n      \"expected\": \"1/1920\",\n      \"actual\": \"1/1920\",\n      \"pass\": true\n    },\n    {\n      \"range\": 2,\n      \"expected\": \"289/464486400\",\n      \"actual\": \"289/464486400\",\n      \"pass\": true\n    },\n    {\n      \"range\": 3,\n      \"expected\": \"6803477/5356234211328000\",\n      \"actual\": \"6803477/5356234211328000\",\n      \"pass\": true\n    },\n    {\n      \"range\": 4,\n      \"expected\": \"73691749/23310331287699456000\",\n      \"actual\": \"73691749/23310331287699456000\",\n      \"pass\": true\n    }\n  ]\n}",
+        "status": "output captured; inspect result"
+      },
+      {
+        "panel": "c14run",
+        "output": "[\n  {\n    \"inputs\": [\n      12,\n      2,\n      10\n    ],\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      2,\n      12,\n      10\n    ],\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      0,\n      0,\n      1\n    ],\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      -1,\n      2,\n      10\n    ],\n    \"expected\": \"rejection\",\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      12,\n      -2,\n      10\n    ],\n    \"expected\": \"rejection\",\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      12,\n      2,\n      0\n    ],\n    \"expected\": \"rejection\",\n    \"pass\": true\n  },\n  {\n    \"inputs\": [\n      12.5,\n      2,\n      10\n    ],\n    \"expected\": \"rejection\",\n    \"pass\": true\n  }\n]",
+        "status": "output captured; inspect result"
+      }
+    ],
+    "excluded": "Python certification and independent verification"
+  }
+}
