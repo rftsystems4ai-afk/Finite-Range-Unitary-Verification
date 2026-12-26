@@ -18,3 +18,7 @@ Author: Liam Grinstead. This record documents computational checks, not an exter
 - [Separate revised certificate replay](separate-certificate-replay-2026-12-26.txt)
 
 These are new executions, not replacements for the original historical log bytes. The first-certificate traceback path is made relative for portability. The numerical scope and original and replay evidence remain distinguished. No independent peer-review or unrestricted mathematical-certification claim is made.
+
+## Historical evidence recovered and verified
+
+The 25 December supplementary archive passed all 30 internal SHA-256 checks. Its Python scripts and figures are byte-identical to the current publication source archive; its superseded manuscript PDF and TeX are not included here. The original CV-011 failure and recovery log hashes match the historical F-001 record exactly. See [historical numerical and certificate outputs](historical-2026-12-24/).

@@ -1,0 +1,21 @@
+parameters 1 1 1
+1 tau 1/1000 enclosure 5.20832938574e-22 5.20833996776e-22
+2 tau 1/1000 enclosure 6.22187108202e-37 6.22199133213e-37
+3 tau 1/1000 enclosure 1.27005968289e-51 1.27033956497e-51
+4 tau 1/1000 enclosure 3.15701114274e-66 3.16567006881e-66
+parameters 2 7/10 -2/5
+1 tau 1/1000 enclosure 3.20132757144e-22 3.20134031987e-22
+2 tau 1/1000 enclosure 1.46913285508e-36 1.46918850772e-36
+3 tau 1/1000 enclosure 1.15195171618e-50 1.15244932413e-50
+4 tau 1/1000 enclosure 1.09868212917e-64 1.10459622376e-64
+parameters 1/2 3 2
+1 tau 1/1000 enclosure 1.05468602364e-20 1.05469084508e-20
+2 tau 1/1000 enclosure 6.37832719159e-35 6.37860456066e-35
+3 tau 1/1000 enclosure 6.59054112444e-49 6.59380935598e-49
+4 tau 1/1000 enclosure 8.28044163515e-63 8.33162949084e-63
+rejected 0 1 1 exact rational c,K>0 and mu!=0 required
+rejected 1 -1 1 exact rational c,K>0 and mu!=0 required
+rejected 1 1 0 exact rational c,K>0 and mu!=0 required
+rejected 101 1 1 dimensionless steps outside supported domain
+rejected 1 1 101 dimensionless steps outside supported domain
+rejected 1.0 1 1 exact rational c,K>0 and mu!=0 required
