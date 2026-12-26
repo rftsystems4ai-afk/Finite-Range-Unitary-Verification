@@ -1,33 +1,11 @@
-# Finite-Range Unitary Verification
+# Separate rational implementation records
 
-By Liam Grinstead
+The calculations below use a separate rational implementation, not independent external peer verification.
 
-This laboratory accompanies *Global Probability Positivity and Statistical Distinguishability of Finite-Range Unitary Dynamics*.
+- [Revised 41-term implementation](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/blob/87bc64370f3604bf586c35057545a3a92a6455ac/cv011/verify.py)
+- [Original 25-term implementation (F-001)](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/blob/87bc64370f3604bf586c35057545a3a92a6455ac/cv011/independent_certificate_attempt1.py)
+- [Fresh revised replay: twelve positive enclosures](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/blob/bee1fd512be5dd43f639419426778a3a590e8512/evidence/separate-certificate-replay-2026-12-26.txt)
+- [Fresh unsuccessful initial replay](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/blob/bee1fd512be5dd43f639419426778a3a590e8512/evidence/initial-certificate-replay-2026-12-26.txt)
+- [Integrated reproducibility record](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/blob/bee1fd512be5dd43f639419426778a3a590e8512/evidence/reproduction-2026-12-26.md)
 
-The aim is simple: let readers check the mathematics for themselves. We preserve successful, failed and inconclusive calculations equally.
-
-## Experiments
-
-- CV-001: Unitary realisability
-- CV-002: Taylor coefficients
-- CV-003: Boundary obstruction
-- CV-004: Constructive approximation
-- CV-005: Unrestricted approximation
-- CV-006: Sharp constants
-- CV-007: Global admissibility
-- CV-008: Minimax structure
-- CV-009: Residual convergence
-- CV-010: Stationary points
-- CV-011: Rational certification
-- CV-012: Statistical witnesses
-- CV-013: Statistical error accounting
-- CV-014: Adversarial testing
-- CV-015: Complete verification suite
-
-## Evidence rules
-
-Keep original inputs, full calculations and outputs. Record assumptions, precision and arithmetic. Link corrections to original failures. Numerical checks are not general proofs. A receipt records an execution, not a guarantee of correctness. Published links must identify fixed source commits.
-
-## Status
-
-Development foundation only. Experiments and publication release are not yet complete.
+The initial assertion failure is a certification failure rather than a mathematical counterexample. Historical records and their fingerprints are retained in the [failure register](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/tree/evidence/failures).
