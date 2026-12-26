@@ -1,0 +1,10 @@
+1 1 1 1 display only: 5.208329385748083e-22 5.208339967756284e-22 quotient: 0.666666338888935 0.9999996666667116
+1 1 1 2 display only: 6.221871081556214e-37 6.221991332601529e-37 quotient: 0.5671954203527905 0.9999996666667111
+Traceback (most recent call last):
+  File "independent_certificate_attempt1.py", line 54, in <module>
+    lo,hi,jlo,jhi=certify(R,F(1,1000),c,K,mu)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "independent_certificate_attempt1.py", line 48, in certify
+    assert 0<lo<=hi
+           ^^^^^^^^
+AssertionError

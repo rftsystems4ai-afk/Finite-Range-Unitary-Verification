@@ -1,0 +1,133 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "results": [
+    {
+      "module": "CV-001",
+      "path": "cv001/verify.py",
+      "returncode": 0,
+      "sha256": "f19dffadfe432a9f0a8ac1440f41f0967efe2e058bffcc7f4ec2ab6ca21d6393",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "Exact Laurent coefficient checks: 3 passed\nA coefficients: {-1: Fraction(1, 2), 1: Fraction(-1, 2)} B coefficients: {-1: Fraction(1, 2), 1: Fraction(1, 2)}\n"
+    },
+    {
+      "module": "CV-002",
+      "path": "cv002/verify.py",
+      "returncode": 0,
+      "sha256": "a812d7b31e78f229b8a5b451fd31e8bb4c7dbf654b54c8fd6be7929e9622add8",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "1 1/3\n2 1/15\n3 31/945\n4 289/14175\n5 317/22275\n6 6803477/638512875\n7 3203699/383107725\n8 73691749/10854718875\n"
+    },
+    {
+      "module": "CV-003",
+      "path": "cv003/verify.py",
+      "returncode": 0,
+      "sha256": "5b76f11c904a7a669538694ea28a5122e1ad2609fc2d6666b383764725df6dab",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "1 -1/3\n2 -1/15\n3 -31/945\n4 -289/14175\n5 -317/22275\n6 -6803477/638512875\n7 -3203699/383107725\n8 -73691749/10854718875\n9 -220387795651/38979295480125\n10 -154473473256043/32157918771103125\n11 -3067237925564317/739632131735371875\n12 -10986877088746410083/3028793579456347828125\n13 -29149921190545617193/9086380738369043484375\n14 -3773045785588766070841/1317525207063511305234375\n15 -72936991223420624186505043/28304394023345413370350078125\n16 -2407505178976917160921870763/1031088639421868629919895703125\n"
+    },
+    {
+      "module": "CV-004",
+      "path": "cv004/verify.py",
+      "returncode": 0,
+      "sha256": "9eb9dd629b212043f6e8e0443543e9a1636bae74e2746cfbb921fe9a87a4d626",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "201 rational grid checks passed; analytic bound checked\nlarge theta correctly rejected\n"
+    },
+    {
+      "module": "CV-005",
+      "path": "cv005/verify.py",
+      "returncode": 0,
+      "sha256": "f21a74682a8610d541b130eba7d29b8eebd3146805c4c94512cac9734a01be75",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "1 1/2\n2 1/8\n3 1/32\n4 1/128\n5 1/512\n6 1/2048\n7 1/8192\n8 1/32768\n9 1/131072\n"
+    },
+    {
+      "module": "CV-006",
+      "path": "cv006/verify.py",
+      "returncode": 0,
+      "sha256": "a1bcbf1dbca59e89b932cd584ee0eaae8e1ee90e250be2360051e296bc1f0c27",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "1 1/1920 0.0005208333333333333\n2 289/464486400 6.221925981040564e-07\n3 6803477/5356234211328000 1.2701978165202708e-09\n4 73691749/23310331287699456000 3.1613342637856946e-12\n"
+    },
+    {
+      "module": "CV-007",
+      "path": "cv007/verify.py",
+      "returncode": 0,
+      "sha256": "c6759fab9bba58c66d97008a408e9ebf57e608b7902ec860d045c159bdc64ebb",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "quotient bounds 536/945 1\nthree assertions passed\n"
+    },
+    {
+      "module": "CV-008",
+      "path": "cv008/verify.py",
+      "returncode": 0,
+      "sha256": "bd14d3f15982807076959724b22271c3312cefd8c08f39dbd66a948a0eb0697e",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "weights [Fraction(3, 1), Fraction(-8, 1), Fraction(6, 1)] exact lower bound 1/100\nSynthetic alternating witness: 3 assertions passed\n"
+    },
+    {
+      "module": "CV-009",
+      "path": "cv009/verify.py",
+      "returncode": 0,
+      "sha256": "28f3a0a577fce1d3926fa3f010d5d9f53fa2b12f72b2f57e8e7fc997f7cc70bb",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "2 endpoint errors 0.0001569365360033417 1.5631838868439254e-05 1.5625683623048127e-06\n4 endpoint errors 4.916581290703233e-06 4.886171418321701e-07 4.8831482131968855e-08\n6 endpoint errors 1.1552196228989864e-07 1.1454828744584316e-08 1.1445164761548688e-09\n8 endpoint errors 2.4127608441452348e-09 2.387019621408854e-10 2.384468939157402e-11\n"
+    },
+    {
+      "module": "CV-010",
+      "path": "cv010/verify.py",
+      "returncode": 0,
+      "sha256": "c12bd12584913ff47397c493400ad5a0339eee9e6ed0204d8aaa3ed78bb16a0c",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "2 1 interior stationary nodes\n4 3 interior stationary nodes\n6 5 interior stationary nodes\n8 7 interior stationary nodes\n"
+    },
+    {
+      "module": "CV-011",
+      "path": "cv011/verify.py",
+      "returncode": 0,
+      "sha256": "d855115831c1704e7e2a20d10ca1063cd926576a761719a87b78dd7503e47e38",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "1 1 1 1 display only: 5.208329385748083e-22 5.208339967756284e-22 quotient: 0.666666338888935 0.9999996666667116\n1 1 1 2 display only: 6.221871082029303e-37 6.221991332128441e-37 quotient: 0.5671954203527905 0.9999996666667111\n1 1 1 3 display only: 1.2700596828908117e-51 1.270339564962838e-51 quotient: 0.5325761877398711 0.9999996666667111\n1 1 1 4 display only: 3.1570111427456213e-66 3.165670068800109e-66 quotient: 0.5135585756943456 0.9999996666667111\n2 7/10 -2/5 1 display only: 3.201327571443591e-22 3.2013403198602394e-22 quotient: 0.6666665842222159 0.9999999466666698\n2 7/10 -2/5 2 display only: 1.4691328550875792e-36 1.4691885077100924e-36 quotient: 0.5671956933516709 0.9999999466666678\n2 7/10 -2/5 3 display only: 1.1519517161895711e-50 1.1524493241227398e-50 quotient: 0.5325764854181657 0.9999999466666678\n2 7/10 -2/5 4 display only: 1.0986821291767633e-64 1.1045962237504314e-64 quotient: 0.5135588950198289 0.9999999466666678\n1/2 3 2 1 display only: 1.0546860236466068e-20 1.0546908450721749e-20 quotient: 0.666665384723 0.9999986666673805\n1/2 3 2 2 display only: 6.378327191598166e-35 6.378604560650399e-35 quotient: 0.5671943976641075 0.9999986666673778\n1/2 3 2 3 display only: 6.590541124448246e-49 6.593809355979286e-49 quotient: 0.5325750872156222 0.9999986666673778\n1/2 3 2 4 display only: 8.280441635151111e-63 8.331629490834157e-63 quotient: 0.5135574034847171 0.9999986666673778\n"
+    },
+    {
+      "module": "CV-012",
+      "path": "cv012/verify.py",
+      "returncode": 0,
+      "sha256": "be09ed214b61a6659df8b7712b20208d27a0ab6a1d826d5644448189faa4cc78",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "four exact synthetic witness checks passed\n"
+    },
+    {
+      "module": "CV-013",
+      "path": "cv013/verify.py",
+      "returncode": 0,
+      "sha256": "c8a749c5bac9be9e800e6f94c29948632cec053c67c27b3774063b9a3e736438",
+      "status": "pass",
+      "stderr": "",
+      "stdout": "2873 1057530 [186623, 497662, 373246] 1066150 1/40 1/20\n"
+    },
+    {
+      "module": "CV-014",
+      "path": "cv014/verify.py",
+      "returncode": 0,
+      "sha256": "fda1a19a0c5d03071541ec3412ab36699cc9660e3fe0630eea18024c125c6f9d",
+      "status": "pass",
+      "stderr": "test_duplicate_nodes (__main__.Adversarial.test_duplicate_nodes) ... ok\ntest_invalid_interval (__main__.Adversarial.test_invalid_interval) ... ok\ntest_invalid_probability (__main__.Adversarial.test_invalid_probability) ... ok\ntest_invalid_weights (__main__.Adversarial.test_invalid_weights) ... ok\ntest_negative_degree (__main__.Adversarial.test_negative_degree) ... ok\ntest_negative_quotient (__main__.Adversarial.test_negative_quotient) ... ok\ntest_zero_coupling (__main__.Adversarial.test_zero_coupling) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.011s\n\nOK\n",
+      "stdout": ""
+    }
+  ],
+  "scope": "Process exit checks, not independent proof verification",
+  "timestamp": "2026-12-26T14:31:20.010204+00:00"
+}

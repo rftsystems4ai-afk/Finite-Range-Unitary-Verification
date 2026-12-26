@@ -28,6 +28,10 @@ The aim is simple: let readers check the mathematics for themselves. We preserve
 
 Keep original inputs, full calculations and outputs. Record assumptions, precision and arithmetic. Link corrections to original failures. Numerical checks are not general proofs. A receipt records an execution, not a guarantee of correctness. Published links must identify fixed source commits.
 
-## Status
+## Computational companion
 
-Development foundation only. Experiments and publication release are not yet complete.
+[Open the interactive laboratory](https://rftsystems4ai-afk.github.io/Finite-Range-Unitary-Verification/). The fifteen Python modules are available in the [fixed source snapshot](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/tree/87bc64370f3604bf586c35057545a3a92a6455ac). Run `python cv015/verify.py` to reproduce the child-process checks.
+
+[26 December 2026 reproducibility record](evidence/reproduction-2026-12-26.md) · [Failure register](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/tree/evidence/failures) · [Separate implementation records](https://github.com/rftsystems4ai-afk/Finite-Range-Unitary-Verification/tree/verification/independent).
+
+Browser demonstrations and Python computations have different scopes. Numerical results and execution receipts do not establish independent proof verification.
